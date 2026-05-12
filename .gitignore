@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datasets and Archives (to save space and avoid GitHub size limits)
+*.csv
+*.zip
+
+# Virtual Environments
+venv/
+env/
+.env/
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
