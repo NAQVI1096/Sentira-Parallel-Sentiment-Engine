@@ -49,6 +49,8 @@ streamlit run app.py
 
 ## 📸 Overview
 <img width="1251" height="491" alt="image" src="https://github.com/user-attachments/assets/46898a05-3c31-41e6-a5b6-6060acc4bdd1" />
+<img width="787" height="482" alt="image" src="https://github.com/user-attachments/assets/e5079331-a279-462b-ad30-ccec8d7d9221" />
+
 
 
 
