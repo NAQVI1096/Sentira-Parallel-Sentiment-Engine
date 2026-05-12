@@ -48,9 +48,9 @@ streamlit run app.py
 ---
 
 ## 📸 Overview
-*(Consider adding a screenshot of your beautiful UI here!)*
+<img width="1251" height="491" alt="image" src="https://github.com/user-attachments/assets/46898a05-3c31-41e6-a5b6-6060acc4bdd1" />
 
----
+
 
 ## 👨‍💻 Developed By
 **Syed Muhammad Zeeshan**  
