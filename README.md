@@ -10,7 +10,7 @@ By leveraging CPU multiprocessing and parallel execution, the engine delivers hi
 
 - **Hybrid NLP Engine:** Combines a custom-trained Random Forest model (for baseline predictions) with VADER sentiment scores (for contextual overrides).
 - **Parallel Computing:** Dynamically utilizes all available CPU cores via `joblib.loky` to maximize throughput and minimize latency.
-- ** UI:** A sleek, modern, dark-themed interface built using Streamlit, featuring real-time metric tracking and aesthetic micro-interactions.
+- UI: A sleek, modern, dark-themed interface built using Streamlit, featuring real-time metric tracking and aesthetic micro-interactions.
 - **Performance Metrics:** Real-time calculation of system latency, overall accuracy, and F1-scores built directly into the dashboard.
 
 ---
